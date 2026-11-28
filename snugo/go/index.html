@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Snugo Mini Games — İndir / Download</title>
+  <meta name="description" content="İnternetsiz bulmaca ve mini oyunlar tek uygulamada — App Store &amp; Google Play'de ücretsiz. / Offline puzzle mini games in one app.">
+  <meta property="og:title" content="Snugo Mini Games">
+  <meta property="og:description" content="Klasik, Kum, Otobüs, Su, Birleştir, Çizgi, Vezirler, Clearway ve dahası — %100 internetsiz, ücretsiz.">
+  <script>
+    (function () {
+      var ua = navigator.userAgent || navigator.vendor || window.opera || "";
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("stay") === "1") return;
+      var iosUrl = "https://apps.apple.com/app/id6831694672";
+      var androidUrl = "https://play.google.com/store/apps/details?id=com.demircan.snugo";
+      var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      if (isIOS) {
+        window.location.replace(iosUrl);
+      } else if (isAndroid) {
+        window.location.replace(androidUrl);
+      }
+    })();
+  </script>
+  <style>
+    :root{color-scheme:light dark;--bg:#0f172a;--card:#1e293b;--ink:#f8fafc;--soft:#94a3b8;--accent:#3b82f6;--green:#16a34a}
+    @media(prefers-color-scheme:light){:root{--bg:#f1f5f9;--card:#ffffff;--ink:#0f172a;--soft:#475569}}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+    .card{width:100%;max-width:440px;background:var(--card);border-radius:24px;padding:32px 24px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.22)}
+    .badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(59,130,246,.15);color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.3px;margin-bottom:14px}
+    h1{margin:0 0 8px;font-size:28px;line-height:1.2}
+    p{margin:0 0 22px;color:var(--soft);font-size:15px}
+    .btns{display:flex;flex-direction:column;gap:12px}
+    a.btn{display:block;padding:15px 20px;border-radius:14px;text-decoration:none;font-weight:700;font-size:16px;color:#fff;transition:transform .12s ease}
+    a.btn:active{transform:scale(.98)}
+    .ios{background:#111827}
+    .android{background:var(--green)}
+    .games{margin:22px 0 16px;font-size:13px;color:var(--soft)}
+    .links{margin-top:18px;font-size:13px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+    .links a{color:var(--soft);text-decoration:none}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">İNTERNETSİZ MİNİ OYUNLAR · ÜCRETSİZ</div>
+    <h1>Snugo Mini Games</h1>
+    <p>Tek uygulamada internetsiz bulmaca oyunları · Offline puzzle mini games in one app.</p>
+    <div class="btns">
+      <a class="btn ios" href="https://apps.apple.com/app/id6831694672">App Store'dan İndir (iOS)</a>
+      <a class="btn android" href="https://play.google.com/store/apps/details?id=com.demircan.snugo">Google Play'den İndir (Android)</a>
+    </div>
+    <div class="games">Klasik · Kum · Otobüs · Su · Birleştir · Çizgi · Vezirler · Clearway</div>
+    <div class="links">
+      <a href="../privacy/">Gizlilik / Privacy</a>
+      <a href="../terms/">Şartlar / Terms</a>
+      <a href="../support/">Destek / Support</a>
+    </div>
+  </main>
+</body>
+</html>
